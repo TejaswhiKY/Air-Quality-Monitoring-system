@@ -16,36 +16,36 @@ The project is simulated and tested using the Wokwi online simulator.
 
 🚀 Features
 
-Real-time gas monitoring
+🔹Real-time gas monitoring
 
-Carbon Monoxide detection (MQ7)
+🔹Carbon Monoxide detection (MQ7)
 
-Air quality detection (MQ135)
+🔹Air quality detection (MQ135)
 
-LCD display output (I2C interface)
+🔹LCD display output (I2C interface)
 
-Buzzer alert for high pollution
+🔹Buzzer alert for high pollution
 
-ESP32 based system (WiFi-ready for cloud integration)
+🔹ESP32 based system (WiFi-ready for cloud integration)
 
-Fully simulated in Wokwi
+
 
 
 🛠️ Components Used
 
-ESP32
+🔹ESP32
 
-MQ7 Gas Sensor
+🔹MQ7 Gas Sensor
 
-MQ135 Gas Sensor
+🔹MQ135 Gas Sensor
 
-16x2 I2C LCD
+🔹16x2 I2C LCD
 
-Buzzer
+🔹Buzzer
 
-Jumper wires
+🔹Jumper wires
 
-Power supply (5V)
+🔹Power supply (5V)
 
 
 
@@ -101,31 +101,31 @@ System continuously monitors air quality in real time.
 
 🧪 Simulation Platform
 
-This project was developed and tested using:
+🔹This project was developed and tested using:
 
-👉 Wokwi ESP32 Simulator
+ Wokwi ESP32 Simulator
+
+
 🔮 Future Improvements
+🔹Add AQI calculation
 
-Add AQI (Air Quality Index) calculation
+🔹Cloud integration (ThingSpeak/Blynk)
 
-Send data to ThingSpeak / Blynk / Firebase
+🔹Mobile app monitoring
 
-Add temperature & humidity sensor (DHT22)
+🔹GPS-based location tracking
 
-Add mobile app notification
+🔹Data logging and analytics
 
-Create web dashboard
-
-Store historical data
 
 🎯 Applications
 
-Smart Homes
+🔹Smart Homes
 
-Industrial Pollution Monitoring
+🔹Industrial Pollution Monitoring
 
-Smart Cities
+🔹Smart Cities
 
-Indoor Air Quality Monitoring
+🔹Indoor Air Quality Monitoring
 
-Environmental Research Projects
+🔹Environmental Research Projects
