@@ -99,14 +99,10 @@ Warning message is displayed
 
 System continuously monitors air quality in real time.
 
-🧪 Simulation Platform
-
-🔹This project was developed and tested using:
-
- Wokwi ESP32 Simulator
 
 
 🔮 Future Improvements
+
 🔹Add AQI calculation
 
 🔹Cloud integration (ThingSpeak/Blynk)
@@ -129,3 +125,11 @@ System continuously monitors air quality in real time.
 🔹Indoor Air Quality Monitoring
 
 🔹Environmental Research Projects
+
+
+🧪 Simulation Platform
+
+🔹This project was developed and tested using:
+
+ Wokwi ESP32 Simulator
+
