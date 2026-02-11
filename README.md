@@ -83,21 +83,21 @@ The project is simulated and tested using the Wokwi online simulator.
 
 ⚙️ Working Principle
 
-MQ7 detects Carbon Monoxide (CO) levels.
+→ MQ7 detects Carbon Monoxide (CO) levels.
 
-MQ135 detects harmful gases like NH3, smoke, CO2.
+→ MQ135 detects harmful gases like NH3, smoke, CO2.
 
-ESP32 reads analog data from both sensors.
+→ ESP32 reads analog data from both sensors.
 
-Values are displayed on the LCD screen.
+→ Values are displayed on the LCD screen.
 
-If gas levels exceed predefined threshold:
+→ If gas levels exceed predefined threshold:
 
-Buzzer turns ON
+→ Buzzer turns ON
 
-Warning message is displayed
+→ Warning message is displayed
 
-System continuously monitors air quality in real time.
+→ System continuously monitors air quality in real time.
 
 
 
